@@ -1,6 +1,6 @@
 // Vlastní soubory: nejdřív síť (aby se projevily změny), bez sítě mezipaměť.
 // YouTube se neukládá.
-const CACHE = 'cviceni-2';
+const CACHE = 'cviceni-3';
 const FILES = ['./', 'index.html', 'styles.css', 'manifest.webmanifest', 'js/main.js', 'js/plan.js', 'js/session.js', 'js/store.js', 'js/video.js', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {

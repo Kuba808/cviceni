@@ -69,6 +69,8 @@ button, .btn {
   color: var(--on-accent);
   font-size: 20px;
 }
+.full { display: block; width: 100%; }
+.contents { display: contents; }
 .plain { border-color: transparent; padding-inline: 8px; color: var(--accent); }
 .link { display: inline-flex; align-items: center; min-height: 48px; font-weight: 600; }
 

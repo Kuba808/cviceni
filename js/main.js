@@ -148,7 +148,7 @@ function dayScreen(weekday) {
     finished && h('p', { class: 'done-note' }, 'Hotovo. Dnešní cvičení máš za sebou.'),
     h('ul', { class: 'list' }, plan.ids.map(exerciseRow)),
     saved && h('a', { class: 'btn main', href: '#cviceni' }, 'Pokračovat v rozcvičeném'),
-    h('button', { class: saved ? 'btn' : 'main', type: 'button', style: 'width:100%', onclick: () => begin(plan) },
+    h('button', { class: saved ? 'btn full' : 'main', type: 'button', onclick: () => begin(plan) },
       `${finished ? 'Cvičit znovu' : 'Začít'}, ${plural(sets)}${short ? '' : ' od každého'}`),
     toggle('Krátká verze', 'Jedna série od každého cviku', short, (on) => { short = on; render(false); }),
     plan.usesBand && bandToggle());
@@ -179,7 +179,7 @@ const remindersScreen = () => h('div', { class: 'stack' },
   h('div', {}, h('h2', {}, 'Cvičení a měření'), h('p', {}, 'Pondělí až sobota v 11:30, v neděli v 8:00 změřit pas a váhu.')),
   h('a', { class: 'btn main', href: 'pripominky-cviceni.ics' }, 'Přidat cvičení'),
   h('div', {}, h('h2', {}, 'Chůze po obědě'), h('p', {}, 'Pondělí až pátek ve 12:15.')),
-  h('a', { class: 'btn', style: 'display:block', href: 'pripominky-chuze.ics' }, 'Přidat chůzi'),
+  h('a', { class: 'btn full', href: 'pripominky-chuze.ics' }, 'Přidat chůzi'),
   h('p', { class: 'sub' }, 'Čas změníš přímo v kalendáři. U opakované události zvol úpravu všech budoucích. Přidávej jen jednou, jinak se události můžou zdvojit.'));
 
 const libraryScreen = () => h('div', { class: 'stack' },
@@ -314,7 +314,7 @@ function trainingScreen() {
     document.body.classList.remove('training');
   };
 
-  const fragment = h('div', { style: 'display:contents' },
+  const fragment = h('div', { class: 'contents' },
     h('div', { class: 'top' }, h('a', { class: 'btn plain', href: '#dnes' }, 'Přerušit'), progress),
     video.el, body, sheet);
   draw(null);
