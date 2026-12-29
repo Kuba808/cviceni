@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f5f6f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121614" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Cvičení">
+<title>Cvičení na dnešek</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="view" tabindex="-1"></main>
+<nav id="tabs" aria-label="Hlavní">
+  <a href="#dnes">Dnes</a>
+  <a href="#tyden">Týden</a>
+  <a href="#mereni">Měření</a>
+</nav>
+<div id="live" class="sr" aria-live="polite"></div>
+<noscript>Aplikace potřebuje zapnutý JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
